@@ -1,0 +1,9 @@
+# On your local machine
+git clone https://github.com/natureswaysoil/optimizer.git
+cd optimizer
+
+# Download and apply the patch file
+git am /path/to/0001-Add-Next.js-dashboard.patch
+
+# Push to GitHub (you'll be asked for credentials)
+git push origin main
